@@ -19,6 +19,11 @@ create nuget
 C:\Users\Administrator\Desktop\nuget.exe pack Shasta\Shasta.nuspec
 ```
 
+push nuget
+```
+dotnet nuget push --source "CrossRepo1" --api-key az .\AWS.Horizon.Shasta.1.0.0.nupkg
+```
+
 Git Remotes:
 - `github`: connected to GitHub here: https://github.com/CrossRepo1/Shasta
 - `gitlab`: TODO

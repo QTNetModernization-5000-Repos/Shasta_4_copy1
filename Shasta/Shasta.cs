@@ -1,4 +1,6 @@
 ﻿using System;
+using Denali;
+using Olympus;
 
 namespace Shasta
 {
@@ -6,7 +8,9 @@ namespace Shasta
     {
         public bool Check(string str)
         {
-            return str == "shasta";
+            DenaliLibrary denali = new DenaliLibrary();
+            OlympusLibrary olympus = new OlympusLibrary();
+            return denali.Check(str) || olympus.Check(str) || str == "shasta";
         }
     }
 }
