@@ -2,7 +2,7 @@
 # Visual Studio Version 16
 VisualStudioVersion = 16.0.31515.178
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Denali", "Denali\Denali.csproj", "{07db5b5e-70ae-43bb-9b80-6682978f9606}"
+Project("{0441F950-A31E-427E-BA30-E9FEE458AE22}") = "Shasta", "Shasta\Shasta.csproj", "{E5DE5633-6EAD-4901-92DE-D859D1FA91C2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -10,15 +10,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{07db5b5e-70ae-43bb-9b80-6682978f9606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{07db5b5e-70ae-43bb-9b80-6682978f9606}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{07db5b5e-70ae-43bb-9b80-6682978f9606}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{07db5b5e-70ae-43bb-9b80-6682978f9606}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5DE5633-6EAD-4901-92DE-D859D1FA91C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5DE5633-6EAD-4901-92DE-D859D1FA91C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5DE5633-6EAD-4901-92DE-D859D1FA91C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5DE5633-6EAD-4901-92DE-D859D1FA91C2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {51a4a7f9-8d14-4369-bbda-7a1fe6c9dce0}
+		SolutionGuid = {3D3CB082-2959-4568-B561-DBCD786781B3}
 	EndGlobalSection
 EndGlobal

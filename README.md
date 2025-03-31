@@ -1,4 +1,4 @@
-## Denali
+## Shasta
 
 A simple .NET Framework library
 
@@ -11,16 +11,16 @@ C:\"Program Files (x86)"\"Microsoft Visual Studio"\2022\BuildTools\MSBuild\Curre
 
 build for release:
 ```
-C:\"Program Files (x86)"\"Microsoft Visual Studio"\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe Denali\Denali.csproj /p:Configuration=Release
+C:\"Program Files (x86)"\"Microsoft Visual Studio"\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe Shasta\Shasta.csproj /p:Configuration=Release
 ```
 
 create nuget
 ```
-C:\Users\Administrator\Desktop\nuget.exe pack Denali\Denali.nuspec
+C:\Users\Administrator\Desktop\nuget.exe pack Shasta\Shasta.nuspec
 ```
 
 Git Remotes:
-- `github`: connected to GitHub here: https://github.com/CrossRepo1/Denali
+- `github`: connected to GitHub here: https://github.com/CrossRepo1/Shasta
 - `gitlab`: TODO
 - `bitbucket`: TODO
 - `ado`: TODO

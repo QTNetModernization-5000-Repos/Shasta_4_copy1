@@ -1,12 +1,12 @@
 ﻿using System;
 
-namespace Denali
+namespace Shasta
 {
-    public class DenaliLibrary
+    public class ShastaLibrary
     {
         public bool Check(string str)
         {
-            return str == "denali";
+            return str == "shasta";
         }
     }
 }

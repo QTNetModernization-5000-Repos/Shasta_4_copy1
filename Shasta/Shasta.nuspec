@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
-    <id>AWS.Horizon.Denali</id>
+    <id>AWS.Horizon.Shasta</id>
     <version>1.0.0</version>
-    <title>Denali</title>
+    <title>Shasta</title>
     <authors>Horizon</authors>
     <owners>AWS</owners>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
@@ -13,6 +13,6 @@
     </dependencies>
   </metadata>
   <files>
-    <file src="bin\Release\Denali.dll" target="lib\net48" />
+    <file src="bin\Release\Shasta.dll" target="lib\net48" />
   </files>
 </package>
